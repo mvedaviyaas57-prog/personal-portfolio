@@ -27,3 +27,6 @@ I am interested in programming and web development.
 
 ## Thank You
 Thank you for visiting my personal portfolio!
+## My Career Goal
+My goal is to become a skilled software developer.
+I want to improve my programming skills.
