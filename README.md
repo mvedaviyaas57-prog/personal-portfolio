@@ -30,3 +30,7 @@ Thank you for visiting my personal portfolio!
 ## My Career Goal
 My goal is to become a skilled software developer.
 I want to improve my programming skills.
+## My Interests
+- Web Development
+- Software Development
+- Technology
