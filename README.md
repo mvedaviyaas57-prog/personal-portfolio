@@ -3,9 +3,8 @@ My personal portfolio webpage
 # My Personal Portfolio
 
 ## About Me
-Hello! I am a Computer Technology student.
-I am interested in programming and web development.
-
+I am a dedicated Computer Technology student.
+I enjoy coding and learning new technologies.
 ## Education
 - Department: Computer Technology
 - Course: Computer Technology
