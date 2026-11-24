@@ -1,2 +1,29 @@
 # personal-portfolio
 My personal portfolio webpage
+# My Personal Portfolio
+
+## About Me
+Hello! I am a Computer Technology student.
+I am interested in programming and web development.
+
+## Education
+- Department: Computer Technology
+- Course: Computer Technology
+
+## Skills
+- C Programming
+- Python
+- HTML
+- CSS
+
+## Projects
+- Personal Portfolio Website
+- Programming Projects
+
+## Hobbies
+- Learning new technologies
+- Reading books
+- Listening to music
+
+## Thank You
+Thank you for visiting my personal portfolio!
