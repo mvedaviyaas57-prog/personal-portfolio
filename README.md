@@ -4,7 +4,10 @@ My personal portfolio webpage
 
 ## About Me
 I am a dedicated Computer Technology student.
-I enjoy coding and learning new technologies.
+I enjoy coding, learning new technologies.
+I am a passionate Computer Technology student.
+I enjoy learning programming and developing websites.
+My aim is to become a software developer
 ## Education
 - Department: Computer Technology
 - Course: Computer Technology
