@@ -3,6 +3,8 @@ My personal portfolio webpage
 # My Personal Portfolio
 
 ## About Me
+I am a dedicated Computer Technology student.
+I enjoy coding, learning new technologies.
 I am a passionate Computer Technology student.
 I enjoy learning programming and developing websites.
 My aim is to become a software developer
@@ -15,6 +17,8 @@ My aim is to become a software developer
 - Python
 - HTML
 - CSS
+- java
+- Web Development
 
 ## Projects
 - Personal Portfolio Website
