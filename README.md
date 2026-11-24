@@ -15,6 +15,8 @@ I am interested in programming and web development.
 - Python
 - HTML
 - CSS
+- java
+- Web Development
 
 ## Projects
 - Personal Portfolio Website
