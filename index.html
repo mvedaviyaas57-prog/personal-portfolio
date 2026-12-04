@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vedaviyaas M | Personal Portfolio</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: lightgray;
+            margin: 0;
+        }
+
+        .login, .portfolio {
+            background-color: white;
+            padding: 30px;
+            margin: 50px auto;
+            width: 350px;
+            max-width: 92%;
+            border-radius: 10px;
+        }
+
+        .portfolio { width: 90%; max-width: 800px; }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+            width: 80%;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .card {
+            border: 1px solid gray;
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        .card h3 { margin-top: 0; }
+
+        .skills span {
+            display: inline-block;
+            background-color: #e8eefc;
+            padding: 6px 12px;
+            margin: 4px;
+            border-radius: 15px;
+        }
+
+        .photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #e8eefc;
+            line-height: 120px;
+            font-size: 50px;
+            margin: 10px auto;
+        }
+
+        a { color: blue; }
+    </style>
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+<div class="login" id="loginPage">
+
+    <h1>👤 My Portfolio</h1>
+
+    <h2>Login</h2>
+
+    <input type="text" placeholder="Username" id="username">
+    <br>
+
+    <input type="password" placeholder="Password" id="password">
+    <br><br>
+
+    <button onclick="login()">Login</button>
+
+</div>
+
+
+<!-- PORTFOLIO PAGE -->
+<div class="portfolio" id="portfolioPage" style="display:none;">
+
+    <div class="photo">👨‍💻</div>
+
+    <h1>VEDAVIYAAS M</h1>
+    <p>Roll No: 26ISR060 | Student & Web Developer</p>
+
+    <hr>
+
+    <h2>About Me</h2>
+    <div class="card">
+        <p>Hello! I am Vedaviyaas, a student who loves learning web development.
+        I build simple and useful websites using HTML, CSS and JavaScript.</p>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>GitHub</span>
+    </div>
+
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>💻 Personal Portfolio</h3>
+        <p>A website that shows my details, skills and projects.</p>
+    </div>
+    <div class="card">
+        <h3>🛒 Web Programs</h3>
+        <p>Practice websites built with HTML, CSS and JavaScript.</p>
+    </div>
+
+    <h2>Education</h2>
+    <div class="card">
+        <p>MSc - Your College Name, Year 2026</p>
+    </div>
+
+    <h2>Contact</h2>
+    <div class="card">
+        <p>📧 Email: yourname@example.com</p>
+        <p>📱 Phone: +91 00000 00000</p>
+        <p>🔗 GitHub: <a href="https://github.com/mvedaviyaas57-prog" target="_blank">mvedaviyaas57-prog</a></p>
+    </div>
+
+    <hr>
+
+    <button onclick="logout()">Logout</button>
+
+    <p>© 2026 Vedaviyaas M</p>
+
+</div>
+
+
+<script>
+
+function login() {
+
+    var username = document.getElementById("username").value;
+    var password = document.getElementById("password").value;
+
+    if (username != "" && password != "") {
+
+        document.getElementById("loginPage").style.display = "none";
+        document.getElementById("portfolioPage").style.display = "block";
+
+    } else {
+
+        alert("Please enter username and password");
+
+    }
+}
+
+function logout() {
+
+    document.getElementById("portfolioPage").style.display = "none";
+    document.getElementById("loginPage").style.display = "block";
+    document.getElementById("username").value = "";
+    document.getElementById("password").value = "";
+
+}
+
+</script>
+
+</body>
+</html>
